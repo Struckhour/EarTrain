@@ -2,6 +2,8 @@
 	import Counter from './Counter.svelte';
 	import welcome from '$lib/images/svelte-welcome.webp';
 	import welcome_fallback from '$lib/images/svelte-welcome.png';
+	import Player from './Player.svelte';
+	let style = 'border: red 1px solid;'
 </script>
 
 <svelte:head>
@@ -25,7 +27,9 @@
 		try editing <strong>src/routes/+page.svelte</strong>
 	</h2>
 
-	<Counter />
+	<h3 {style}>Hi there.</h3>
+
+	<Player />
 </section>
 
 <style>
